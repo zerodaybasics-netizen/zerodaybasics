@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Cybersecurity Dark Theme - ZeroDay Basics */
+    --background: 0 0% 3%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary Red - ZeroDay Brand */
+    --primary: 357 92% 47%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 357 92% 55%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 357 92% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 357 92% 47%;
+
+    --radius: 0.75rem;
+
+    /* Custom Design Tokens */
+    --cyber-red: 357 92% 47%;
+    --cyber-red-glow: 357 92% 55%;
+    --cyber-dark: 0 0% 5%;
+    --cyber-darker: 0 0% 3%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 3%) 0%, hsl(357 92% 10%) 100%);
+    --gradient-glow: linear-gradient(90deg, transparent, hsl(357 92% 47% / 0.3), transparent);
+    
+    /* Shadows & Glows */
+    --shadow-red-glow: 0 0 30px hsl(357 92% 47% / 0.5);
+    --shadow-red-strong: 0 0 50px hsl(357 92% 47% / 0.7);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
